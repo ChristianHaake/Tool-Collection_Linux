@@ -25,10 +25,6 @@ Die Empfehlungen werden aus praktischer Nutzung kuratiert. Sie erheben keinen An
 - **Zweck:** Blazing-fast system monitoring for your desktop (built with Rust, Tauri & Svelte).
 - **Warum hier:** Knuepft an das bewaehrte btop-Konzept an, modern neu umgesetzt, und ist plattformuebergreifend nutzbar, unter einer freizuegigen Open-Source-Lizenz, mit grosser aktiver Community.
 
-### [humanizer](https://github.com/blader/humanizer)
-
-Agent-Skill, der typische Muster KI-generierter Texte entfernt.
-
 ### [super-productivity/super-productivity](https://github.com/super-productivity/super-productivity/blob/master/README.md)
 
 Aufgabenverwaltung mit Timeboxing und Zeiterfassung, inklusive Anbindung an Jira, GitLab, GitHub und OpenProject.
@@ -45,14 +41,6 @@ PDF-Editor mit OCR, Formularen, Konvertierung und Schwärzung, der lokal arbeite
 
 Freie Office-Suite (AGPL) mit Text, Tabellen, Präsentationen und PDF; offline nutzbar und kompatibel mit .docx, .xlsx und .pptx.
 
-### [ONLYOFFICE](https://www.onlyoffice.com/)
-
-Office-Suite mit hoher Kompatibilität zu .docx, .xlsx und .pptx.
-
-### [LibreOffice](https://www.libreoffice.org/)
-
-Quelloffene Standard-Office-Suite für Text, Tabellen und Präsentationen.
-
 ### [Obsidian](https://obsidian.md/)
 
 Wissensmanagement auf Basis lokaler, verlinkter Markdown-Dateien mit großem Plugin-Ökosystem.
@@ -61,29 +49,13 @@ Wissensmanagement auf Basis lokaler, verlinkter Markdown-Dateien mit großem Plu
 
 Hierarchische Notizanwendung mit Rich-Text, Syntax-Highlighting und Tabellen.
 
-### [Apostrophe](https://apps.gnome.org/Apostrophe/)
-
-Ablenkungsfreier Markdown-Editor für GNOME mit Live-Vorschau und Pandoc-Export.
-
 ### [Freeplane](https://www.freeplane.org/)
 
 Mindmapping und Wissensstrukturierung; Alternative zu MindNode und MindManager.
 
-### [Kimai](https://www.kimai.org/)
-
-Selbst hostbare Zeiterfassung für Projekte, Aufgaben und Abrechnung.
-
-### [GnuCash](https://www.gnucash.org/)
-
-Buchhaltung mit doppelter Buchführung für private und geschäftliche Finanzen.
-
 ### [Okular](https://okular.kde.org/)
 
 Dokumentenbetrachter für PDF, EPUB und mehr mit Annotationen, Formularen und Signaturen.
-
-### [PDF Studio](https://www.qoppa.com/pdfstudio/)
-
-Kommerzieller PDF-Editor als Alternative zu Adobe Acrobat Pro.
 
 ## Entwicklung
 
@@ -99,14 +71,6 @@ Telemetriefreier Community-Build von VS Code unter MIT-Lizenz.
 
 Sehr schneller Text- und Code-Editor mit Multi-Cursor und Paketverwaltung.
 
-### [Vim](https://www.vim.org/)
-
-Modaler Terminal-Editor, auf fast jedem Linux-System vorinstalliert.
-
-### [Ghostty](https://ghostty.org/)
-
-GPU-beschleunigter Terminalemulator mit nativer Wayland- und GTK-Unterstützung.
-
 ### [chezmoi](https://www.chezmoi.io/)
 
 Verwaltet Dotfiles über Git, mit Vorlagen, Secrets und gerätespezifischen Profilen.
@@ -115,63 +79,7 @@ Verwaltet Dotfiles über Git, mit Vorlagen, Secrets und gerätespezifischen Prof
 
 Grafischer Git-Client mit Commit-Graph und Konfliktlöser.
 
-### [Sublime Merge](https://www.sublimemerge.com/)
-
-Schneller Git-Client der Sublime-Text-Entwickler mit präziser Diff-Engine.
-
-### [SmartGit](https://www.syntevo.com/smartgit/)
-
-Git-Client mit Fokus auf Rebase-Workflows und Merge-Unterstützung.
-
-### [Meld](https://meldmerge.org/)
-
-Grafischer Vergleich und Merge für Dateien und Verzeichnisse.
-
-### [KDiff3](https://apps.kde.org/kdiff3/)
-
-3-Wege-Vergleich und Merge mit automatischer Konfliktauflösung.
-
-### [Beyond Compare](https://www.scootersoftware.com/)
-
-Kommerzielles Vergleichswerkzeug für Dateien, Ordner, Archive und FTP.
-
-### [DBeaver](https://dbeaver.io/)
-
-Universelles Datenbank-Werkzeug für relationale und NoSQL-Datenbanken mit über 100 Treibern.
-
-### [OpenCode](https://opencode.ai/)
-
-Quelloffener Coding-Agent für das Terminal mit freier Modellwahl.
-
-### [Kate](https://kate-editor.org/)
-
-Text- und Code-Editor von KDE mit Syntax-Highlighting, Tabs und Terminal.
-
 ## Dateien & Synchronisation
-
-### [Dolphin](https://apps.kde.org/dolphin/)
-
-Funktionsreicher Dateimanager mit Tabs, geteilter Ansicht und Netzwerkzugriff.
-
-### [Double Commander](https://doublecmd.sourceforge.io/)
-
-Zwei-Fenster-Dateimanager nach dem Vorbild des Total Commander.
-
-### [Krusader](https://apps.kde.org/krusader/)
-
-Twin-Panel-Dateimanager für KDE mit Archiv-, FTP- und SFTP-Unterstützung.
-
-### [Midnight Commander](https://midnight-commander.org/)
-
-Klassischer zweispaltiger Dateimanager für das Terminal.
-
-### [nnn](https://github.com/jarun/nnn)
-
-Sehr schneller, ressourcenschonender Terminal-Dateimanager mit Plugins.
-
-### [LF](https://github.com/gokcehan/lf)
-
-Terminal-Dateimanager in Go mit Vim-Navigation und anpassbaren Vorschauen.
 
 ### [LocalSend](https://localsend.org/)
 
@@ -191,10 +99,6 @@ Dezentrale, Ende-zu-Ende-verschlüsselte Dateisynchronisation zwischen Geräten.
 
 Firefox-basierter Browser mit vertikalen Tabs und Split-Views.
 
-### [Google Chrome](https://www.google.com/chrome/)
-
-Weit verbreiteter Browser mit hoher Webkompatibilität und Konto-Synchronisation.
-
 ### [Firefox](https://www.firefox.com/)
 
 Quelloffener Browser mit Fokus auf Privatsphäre und Anpassbarkeit.
@@ -202,26 +106,6 @@ Quelloffener Browser mit Fokus auf Privatsphäre und Anpassbarkeit.
 ### [Chromium](https://www.chromium.org/)
 
 Quelloffene Basis von Chrome ohne proprietäre Google-Komponenten.
-
-### [Thunderbird](https://www.thunderbird.net/)
-
-E-Mail-, Kalender-, Adressbuch- und Feed-Client von Mozilla.
-
-### [Evolution](https://wiki.gnome.org/Apps/Evolution)
-
-Groupware für GNOME mit E-Mail, Kalender und Aufgaben sowie guter Exchange- und Microsoft-365-Anbindung.
-
-### [Kontact](https://kontact.kde.org/)
-
-PIM-Suite von KDE mit KMail, KOrganizer und KAddressBook.
-
-### [Nextcloud Calendar](https://nextcloud.com/)
-
-CalDAV-Kalender, selbst gehostet und geräteübergreifend synchronisiert.
-
-### [Nextcloud Contacts](https://nextcloud.com/)
-
-CardDAV-Adressbuch, selbst gehostet und geräteübergreifend synchronisiert.
 
 ### [Beeper](https://www.beeper.com/)
 
@@ -253,14 +137,6 @@ Lokale, KI-gestützte Transkription von Audio- und Videodateien; offline und dam
 
 Lokales KI-Sprachstudio für Stimmklonen, Sprachsynthese und systemweites Diktieren; Open-Source-Alternative zu ElevenLabs.
 
-### [GIMP](https://www.gimp.org/)
-
-Bildbearbeitung für Retusche, Komposition und Grafik; freie Alternative zu Photoshop.
-
-### [Krita](https://krita.org/)
-
-Malprogramm für digitale Illustration mit starker Pinsel-Engine.
-
 ### [Pinta](https://www.pinta-project.com/)
 
 Schlanke Bildbearbeitung für schnelle Zuschnitte und einfache Effekte.
@@ -284,10 +160,6 @@ Fotoverwaltung mit Gesichtserkennung, Geotagging und Metadaten-Editor.
 ### [Inkscape](https://inkscape.org/)
 
 Vektorgrafik-Editor auf Basis des SVG-Standards; Alternative zu Illustrator.
-
-### [Figma](https://www.figma.com/)
-
-Webbasiertes Interface-Design und Prototyping, läuft im Browser.
 
 ### [Scribus](https://www.scribus.net/)
 
@@ -339,17 +211,9 @@ Bildschirmaufnahme mit geringer Systemlast, Hardware-Encoding und Replay-Puffer 
 
 ## Sicherheit & Privatsphäre
 
-### [1Password](https://1password.com/)
-
-Kommerzieller Passwortmanager mit Passkeys und nativer Linux-App.
-
 ### [KeePassXC](https://keepassxc.org/)
 
 Lokaler, quelloffener Passwortmanager mit verschlüsselter .kdbx-Datenbank und Browser-Anbindung.
-
-### [pass](https://www.passwordstore.org/)
-
-Terminalbasierter Passwortmanager mit GPG-Verschlüsselung und Git-Versionierung.
 
 ### [Flatseal](https://github.com/tchx84/Flatseal)
 
@@ -369,14 +233,6 @@ Verwaltung von Dateisystem-Snapshots für Btrfs und LVM, mit Rollback vor und na
 
 Systemsicherung per Btrfs-Snapshots oder rsync; Time-Machine-Ersatz fürs Basissystem.
 
-### [Back In Time](https://github.com/bit-team/backintime)
-
-Dateibasiertes Backup mit Versionierung über Hardlinks und Zeitplan.
-
-### [Déjà Dup](https://apps.gnome.org/DejaDup/)
-
-Einsteigerfreundliche, inkrementelle und verschlüsselte Datensicherung für GNOME.
-
 ### [rsync](https://rsync.samba.org/)
 
 Kommandozeilenwerkzeug für schnelle, differentielle Dateiübertragung und Synchronisation.
@@ -385,9 +241,6 @@ Kommandozeilenwerkzeug für schnelle, differentielle Dateiübertragung und Synch
 
 Synchronisation mit über 40 Cloud-Speicherdiensten, inklusive Verschlüsselung und Mount.
 
-### [Clonezilla](https://clonezilla.org/)
-
-Live-Umgebung zum Klonen und Wiederherstellen ganzer Partitionen und Festplatten.
 
 ## System & Desktop
 
@@ -418,10 +271,6 @@ Verwaltung von Logitech-Mäusen, -Tastaturen und Unifying-/Bolt-Empfängern.
 ### [Bazaar](https://github.com/kolunmi/bazaar)
 
 Kuratierter Software-Store für Flatpak-Anwendungen.
-
-### [GNOME Boxes](https://apps.gnome.org/Boxes/)
-
-Einfache Virtualisierung für Linux- und Windows-VMs auf QEMU/KVM-Basis.
 
 ### [Polonium](https://github.com/zeroxoneafour/polonium)
 
